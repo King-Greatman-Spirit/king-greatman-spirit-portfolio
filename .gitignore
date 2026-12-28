@@ -43,3 +43,6 @@ KGS_Deploy_Bundle.zip
 # commands.txt
 # KGS.json
 # KGS/
+# database dumps - backed up privately
+KGS.json
+
